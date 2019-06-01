@@ -1,8 +1,9 @@
 # Initialize the API Data
 Before systems can be setup, we must define the APIs that will be used in the integration.  
 This definition is in the api_def table of the database.  
+
 To view goto Orchestrator API and click on the Data Explorer
-In the data explorer, choose the mys:api_def entity 
+In the data explorer, choose the `mys:api_def` entity 
 
 Because the lab is focused on the integration between Rally and Jira, there are 2 API definitions: 
 1.  Rally
