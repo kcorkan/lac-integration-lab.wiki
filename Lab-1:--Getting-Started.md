@@ -1,5 +1,3 @@
-# Lab 1: Getting Started
-
 ## About
 The purpose of this lab is to setup the APIs in preparation for setting up an integration.  
 
