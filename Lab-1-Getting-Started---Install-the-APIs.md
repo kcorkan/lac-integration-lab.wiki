@@ -1,5 +1,3 @@
-# [Lab 1: Getting Started]  Install the API
-
 ## Prerequisites 
  You are running the Live API Creator server locally 
 
