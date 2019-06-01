@@ -25,3 +25,5 @@
 * Orchestrator API 
 
 ![Alt Text](/images/apis.png "Integration Teamspaces")
+
+NOTE: Teamspaces is being used here to keep the integration APIs separate from other lab APIs during classroom instruction.  This may not be necessary for other scenarios.  
