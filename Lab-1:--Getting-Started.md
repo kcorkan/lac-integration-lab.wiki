@@ -5,4 +5,4 @@ The purpose of this lab is to setup the APIs in preparation for setting up an in
 
 ## Steps
 ### 1.1 Install the APIs 
-### 1.2 API Components
+### 1.2 Review API Components
