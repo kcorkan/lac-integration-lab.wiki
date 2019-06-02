@@ -41,4 +41,14 @@ A source system_ident and target system_ident is needed from Lab 2.
 * system_ident for the system (1)
 * Query in Rally format (Project.Name = "My ART")
 * And Ordinal - The ordinal sets the order in which the sync configurations run if polling.  If a particular item type is dependent on another item type, it should be run after the object type it is dependent on and thus have a higher ordinal.  
-* Enter last run in ISO format.  This indicates how far back the system will look for items.  Everytime a sync is successfully run, this will be updated.  
+* Enter last run in ISO format.  This indicates how far back the system will look for items.  Everytime a sync is successfully run, this will be updated. 
+* Save the sync_config 
+
+# Associate fields with the sync_config
+* Field defs were added when the cfg_obj was setup
+* These field defs need to be associated with the sync config 
+* Click on the sync_config 
+* In the child window, select Insert to add a sync_cfg_fld record 
+* In the empty record, double click on the ac_sync_cfg_fld to get a dialog that will allow you to choose a field.
+* Select all the fields to sync for the object type and system.  
+* Save the records.  
