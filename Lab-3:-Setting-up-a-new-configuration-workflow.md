@@ -25,3 +25,20 @@ A source system_ident and target system_ident is needed from Lab 2.
 * Save the record. 
 * This may take some time as there is a rule on the cfg_obj_field table to go to each API and call a function called validateField to verify that the field exists in the system and add that field to the field_def table for the system and type.  
 * Try entering a bogus field and you will get an error. 
+
+# Update the Sync Config in the SOURCE System Specific API 
+* When the validateField was called for both APIs, the fields for the object type and system were added into the system specific field_def table.  
+* For the source system, we need to associate those fields with a specific sync_cfg.  
+* The sync_cfg tells the source system which system, object and fields the integration is interested in.  In the case of polling, this configuration is used to query the API.  
+* In the case of using webhooks, this configuration is used to pick out the relevant portions of the webhook payload.  
+* Navigate to the system specific API for the source system (Agile Central API) 
+* Click on the Data Explorer
+* Navigate to the Entity ac_sync_cfg 
+* Click the insert button
+* Add the following to the record:
+* Descriptive Name
+* Object Type (PortfolioItem/Feature)
+* system_ident for the system (1)
+* Query in Rally format (Project.Name = "My ART")
+* And Ordinal - The ordinal sets the order in which the sync configurations run if polling.  If a particular item type is dependent on another item type, it should be run after the object type it is dependent on and thus have a higher ordinal.  
+* Enter last run in ISO format.  This indicates how far back the system will look for items.  Everytime a sync is successfully run, this will be updated.  
