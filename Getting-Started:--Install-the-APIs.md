@@ -21,13 +21,13 @@
 8. Logout of the Live API Creator Server (if logged in)
 9. Login to the Live API Creator Server with the credentials:
 
-[(/images/login.png "CA Live API Creator Login")]
+![Alt Text](images/login.png)
 
 10. When logged into Live API Creator, notice that you are in the integration teamspace and the following 3 APIs:
 * Agile Central API
 * Jira API
 * Orchestrator API
 
-![Alt Text](/images/apis.png)
+![Alt Text](images/apis.png)
 
 NOTE: Teamspaces is being used here to keep the integration APIs separate from other lab APIs during classroom instruction.  This may not be necessary for other scenarios.  
