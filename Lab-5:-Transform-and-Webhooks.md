@@ -23,7 +23,7 @@
 |------------|------------|-------------|---------|---------|----|
 |Summary        |Name     |            | |1        |1        |
 |Project            |Project     |         | |1        |1        |
-|Epic Link        |PortfolioItem  |    |transformXRef         |1        |1        |
+|Epic Link        |PortfolioItem  |    |transformXref         |1        |1        |
 
 * Save the record
 * This may take some time as there is a rule on the cfg_obj_field table to go to each API and call a function called validateField to verify that the field exists in the system and add that field to the field_def table for the system and type.  
