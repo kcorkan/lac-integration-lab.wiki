@@ -18,7 +18,7 @@
    ```
 6. Copy the integration-utils.jar from the UserFiles folder into the Live API Creator Server libraries:
    ```
-     cp -f ./UserFiles/integration-utils-1.0-SNAPSHOT-jar-with-dependencies.jar <Live API Creator Folder>/CALiveAPICreator/webapps/WEB-INF/lib
+     cp -f ./UserFiles/integration-utils-1.0-SNAPSHOT-jar-with-dependencies.jar <Live API Creator Folder>/CALiveAPICreator/webapps/CALiveAPICreator/WEB-INF/lib
    ```
 7. Start the Live API Creator Server
 8. Logout of the Live API Creator Server (if logged in)
