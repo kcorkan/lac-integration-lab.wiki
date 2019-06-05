@@ -21,7 +21,7 @@
 8. Logout of the Live API Creator Server (if logged in)
 9. Login to the Live API Creator Server with the credentials:
 
-![Alt Text](/images/login.png "CA Live API Creator Login")
+[(/images/login.png "CA Live API Creator Login")]
 
 10. When logged into Live API Creator, notice that you are in the integration teamspace and the following 3 APIs:
 * Agile Central API
