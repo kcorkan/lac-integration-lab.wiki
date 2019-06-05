@@ -2,21 +2,21 @@
   {
     "name": "Jira Story",
     "object_type": "Story",
-    "system_ident": 1,
+    "system_ident": "{JIRA_SYSTEM_IDENT}",
     "ordinal": 1,
     "last_run": "2019-06-04T17:03:52.318+00:00",
     "fields": [
       {
         "jira_sync_cfg_ident": 1,
-        "jira_field_def_ident": 1
+        "jira_field_def_ident": "{JIRA FIELD_DEF_IDENT FOR SYNC_CONFIG}"
       },
       {
         "jira_sync_cfg_ident": 1,
-        "jira_field_def_ident": 2
+        "jira_field_def_ident": "{JIRA FIELD_DEF_IDENT FOR SYNC_CONFIG}"
       },
       {
         "jira_sync_cfg_ident": 1,
-        "jira_field_def_ident": 3
+        "jira_field_def_ident": "{JIRA FIELD_DEF_IDENT FOR SYNC_CONFIG}"
       }
     ]
   }

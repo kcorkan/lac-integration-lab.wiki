@@ -1,0 +1,352 @@
+{
+  "timestamp": 1536684526199,
+  "webhookEvent": "jira:issue_updated",
+  "issue_event_type_name": "issue_commented",
+  "user": {
+    "self": "https://myCompany.com/rest/api/2/user?username=U9058",
+    "name": "U9058",
+    "key": "u9058",
+    "emailAddress": "people@company.com",
+    "avatarUrls": {
+      "48x48": "https://myCompany.com/secure/useravatar?ownerId=u9058&avatarId=11401",
+      "24x24": "https://myCompany.com/secure/useravatar?size=small&ownerId=u9058&avatarId=11401",
+      "16x16": "https://myCompany.com/secure/useravatar?size=xsmall&ownerId=u9058&avatarId=11401",
+      "32x32": "https://myCompany.com/secure/useravatar?size=medium&ownerId=u9058&avatarId=11401"
+    },
+    "displayName": "People People",
+    "active": true,
+    "timeZone": "America/Chicago"
+  },
+  "issue": {
+    "id": "27371",
+    "self": "https://myCompany.com/rest/api/2/issue/27371",
+    "key": "KC1-123",
+    "fields": {
+      "issuetype": {
+        "self": "https://myCompany.com/rest/api/2/issuetype/10100",
+        "id": "10100",
+        "description": "Created by JIRA Software - do not edit or delete. Issue type for a user story.",
+        "iconUrl": "https://myCompany.com/images/icons/issuetypes/story.svg",
+        "name": "Story",
+        "subtask": false
+      },
+      "timespent": null,
+      "project": {
+        "self": "https://myCompany.com/rest/api/2/project/12300",
+        "id": "12300",
+        "key": "CB",
+        "name": "my Project",
+        "avatarUrls": {
+          "48x48": "https://myCompany.com/secure/projectavatar?avatarId=10324",
+          "24x24": "https://myCompany.com/secure/projectavatar?size=small&avatarId=10324",
+          "16x16": "https://myCompany.com/secure/projectavatar?size=xsmall&avatarId=10324",
+          "32x32": "https://myCompany.com/secure/projectavatar?size=medium&avatarId=10324"
+        }
+      },
+      "fixVersions": [],
+      "customfield_11001": null,
+      "customfield_11002": null,
+      "aggregatetimespent": null,
+      "resolution": null,
+      "customfield_11201": null,
+      "customfield_11003": null,
+      "customfield_10113": null,
+      "customfield_11004": {
+        "self": "https://myCompany.com/rest/api/2/customFieldOption/10504",
+        "value": "Y2K",
+        "id": "10504"
+      },
+      "customfield_11203": null,
+      "customfield_11400": null,
+      "customfield_10900": null,
+      "customfield_10901": null,
+      "customfield_10902": null,
+      "resolutiondate": null,
+      "workratio": -1,
+      "lastViewed": "2018-09-11T11:45:44.671-0500",
+      "watches": {
+        "self": "https://myCompany.com/rest/api/2/issue/CB-4037/watchers",
+        "watchCount": 3,
+        "isWatching": true
+      },
+      "created": "2018-05-23T10:51:35.501-0500",
+      "priority": {
+        "self": "https://myCompany.com/rest/api/2/priority/3",
+        "iconUrl": "https://myCompany.com/images/icons/priorities/medium.svg",
+        "name": "Medium",
+        "id": "3"
+      },
+      "customfield_10102": null,
+      "customfield_10300": null,
+      "labels": [
+        "PI42018"
+      ],
+      "customfield_11502": null,
+      "customfield_11501": null,
+      "timeestimate": null,
+      "aggregatetimeoriginalestimate": null,
+      "versions": [],
+      "issuelinks": [],
+      "assignee": {
+        "self": "https://myCompany.com/rest/api/2/user?username=S9054",
+        "name": "S9054",
+        "key": "s9054",
+        "emailAddress": "people@company.com",
+        "avatarUrls": {
+          "48x48": "https://secure.gravatar.com/avatar/68bc38efafc36b34aacdb4b30b277cca?d=mm&s=48",
+          "24x24": "https://secure.gravatar.com/avatar/68bc38efafc36b34aacdb4b30b277cca?d=mm&s=24",
+          "16x16": "https://secure.gravatar.com/avatar/68bc38efafc36b34aacdb4b30b277cca?d=mm&s=16",
+          "32x32": "https://secure.gravatar.com/avatar/68bc38efafc36b34aacdb4b30b277cca?d=mm&s=32"
+        },
+        "displayName": "Joe Smity",
+        "active": true,
+        "timeZone": "America/Chicago"
+      },
+      "updated": "2018-09-11T11:45:44.555-0500",
+      "status": {
+        "self": "https://myCompany.com/rest/api/2/status/11200",
+        "description": "New",
+        "iconUrl": "https://myCompany.com/images/icons/statuses/generic.png",
+        "name": "New",
+        "id": "11200",
+        "statusCategory": {
+          "self": "https://myCompany.com/rest/api/2/statuscategory/2",
+          "id": 2,
+          "key": "new",
+          "colorName": "blue-gray",
+          "name": "To Do"
+        }
+      },
+      "components": [],
+      "timeoriginalestimate": null,
+      "description": "As a Developer, I want a central location to view the status of all of my applications .",
+      "customfield_11100": null,
+      "customfield_11101": null,
+      "customfield_11500": null,
+      "timetracking": {},
+      "customfield_10005": "CB-1341",
+      "customfield_10600": null,
+      "attachment": [],
+      "aggregatetimeestimate": null,
+      "summary": "configure stuff",
+      "creator": {
+        "self": "https://myCompany.com/rest/api/2/user?username=K4609",
+        "name": "K4609",
+        "key": "k4609",
+        "emailAddress": "people@company.com",
+        "avatarUrls": {
+          "48x48": "https://myCompany.com/secure/useravatar?ownerId=k4609&avatarId=11303",
+          "24x24": "https://myCompany.com/secure/useravatar?size=small&ownerId=k4609&avatarId=11303",
+          "16x16": "https://myCompany.com/secure/useravatar?size=xsmall&ownerId=k4609&avatarId=11303",
+          "32x32": "https://myCompany.com/secure/useravatar?size=medium&ownerId=k4609&avatarId=11303"
+        },
+        "displayName": "Frank Jones",
+        "active": true,
+        "timeZone": "America/Chicago"
+      },
+      "subtasks": [],
+      "reporter": {
+        "self": "https://myCompany.com/rest/api/2/user?username=S9054",
+        "name": "S9054",
+        "key": "s9054",
+        "emailAddress": "john@company.com",
+        "avatarUrls": {
+          "48x48": "https://secure.gravatar.com/avatar/68bc38efafc36b34aacdb4b30b277cca?d=mm&s=48",
+          "24x24": "https://secure.gravatar.com/avatar/68bc38efafc36b34aacdb4b30b277cca?d=mm&s=24",
+          "16x16": "https://secure.gravatar.com/avatar/68bc38efafc36b34aacdb4b30b277cca?d=mm&s=16",
+          "32x32": "https://secure.gravatar.com/avatar/68bc38efafc36b34aacdb4b30b277cca?d=mm&s=32"
+        },
+        "displayName": "John Smith",
+        "active": true,
+        "timeZone": "America/Chicago"
+      },
+      "aggregateprogress": {
+        "progress": 0,
+        "total": 0
+      },
+      "customfield_10200": null,
+      "customfield_10400": "Ensure logging shows up in Kabana\r\nEnsure grafana dashboard is accessible by all development team members\r\n",
+      "customfield_10115": null,
+      "customfield_11204": null,
+      "customfield_10116": "0|o0053k:",
+      "customfield_11205": null,
+      "environment": null,
+      "customfield_10117": 8,
+      "customfield_11206": "2018-05-22",
+      "customfield_11207": "2018-05-23",
+      "customfield_11208": null,
+      "customfield_11209": null,
+      "duedate": null,
+      "progress": {
+        "progress": 0,
+        "total": 0
+      },
+      "comment": {
+        "comments": [
+          {
+            "self": "https://myCompany.com/rest/api/2/issue/27371/comment/20307",
+            "id": "20307",
+            "author": {
+              "self": "https://myCompany.com/rest/api/2/user?username=25499",
+              "name": "25499",
+              "key": "ID14715",
+              "emailAddress": "people@company.com",
+              "avatarUrls": {
+                "48x48": "https://secure.gravatar.com/avatar/46494119405c9127fd1290c077e4546c?d=mm&s=48",
+                "24x24": "https://secure.gravatar.com/avatar/46494119405c9127fd1290c077e4546c?d=mm&s=24",
+                "16x16": "https://secure.gravatar.com/avatar/46494119405c9127fd1290c077e4546c?d=mm&s=16",
+                "32x32": "https://secure.gravatar.com/avatar/46494119405c9127fd1290c077e4546c?d=mm&s=32"
+              },
+              "displayName": "Sally Person",
+              "active": true,
+              "timeZone": "America/Chicago"
+            },
+            "body": "Development will add additional tasks for each component.",
+            "updateAuthor": {
+              "self": "https://myCompany.com/rest/api/2/user?username=25499",
+              "name": "25499",
+              "key": "ID14715",
+              "emailAddress": "sally@company.com",
+              "avatarUrls": {
+                "48x48": "https://secure.gravatar.com/avatar/46494119405c9127fd1290c077e4546c?d=mm&s=48",
+                "24x24": "https://secure.gravatar.com/avatar/46494119405c9127fd1290c077e4546c?d=mm&s=24",
+                "16x16": "https://secure.gravatar.com/avatar/46494119405c9127fd1290c077e4546c?d=mm&s=16",
+                "32x32": "https://secure.gravatar.com/avatar/46494119405c9127fd1290c077e4546c?d=mm&s=32"
+              },
+              "displayName": "Sally Person",
+              "active": true,
+              "timeZone": "America/Chicago"
+            },
+            "created": "2018-08-09T11:54:38.621-0500",
+            "updated": "2018-08-09T11:54:38.621-0500"
+          },
+          {
+            "self": "https://myCompany.com/rest/api/2/issue/27371/comment/20324",
+            "id": "20324",
+            "author": {
+              "self": "https://myCompany.com/rest/api/2/user?username=25499",
+              "name": "25499",
+              "key": "ID14715",
+              "emailAddress": "sally@company.com",
+              "avatarUrls": {
+                "48x48": "https://secure.gravatar.com/avatar/46494119405c9127fd1290c077e4546c?d=mm&s=48",
+                "24x24": "https://secure.gravatar.com/avatar/46494119405c9127fd1290c077e4546c?d=mm&s=24",
+                "16x16": "https://secure.gravatar.com/avatar/46494119405c9127fd1290c077e4546c?d=mm&s=16",
+                "32x32": "https://secure.gravatar.com/avatar/46494119405c9127fd1290c077e4546c?d=mm&s=32"
+              },
+              "displayName": "Sally PErson",
+              "active": true,
+              "timeZone": "America/Chicago"
+            },
+            "body": "[~K4609]Can you please add tasks to this story after the enabler work is complete.",
+            "updateAuthor": {
+              "self": "https://myCompany.com/rest/api/2/user?username=U9058",
+              "name": "U9058",
+              "key": "u9058",
+              "emailAddress": "paul@company.com",
+              "avatarUrls": {
+                "48x48": "https://myCompany.com/secure/useravatar?ownerId=u9058&avatarId=11401",
+                "24x24": "https://myCompany.com/secure/useravatar?size=small&ownerId=u9058&avatarId=11401",
+                "16x16": "https://myCompany.com/secure/useravatar?size=xsmall&ownerId=u9058&avatarId=11401",
+                "32x32": "https://myCompany.com/secure/useravatar?size=medium&ownerId=u9058&avatarId=11401"
+              },
+              "displayName": "Paul Evans",
+              "active": true,
+              "timeZone": "America/Chicago"
+            },
+            "created": "2018-08-13T11:28:31.768-0500",
+            "updated": "2018-08-13T11:30:29.460-0500"
+          },
+          {
+            "self": "https://myCompany.com/rest/api/2/issue/27371/comment/20949",
+            "id": "20949",
+            "author": {
+              "self": "https://myCompany.com/rest/api/2/user?username=U9058",
+              "name": "U9058",
+              "key": "u9058",
+              "emailAddress": "paul@company.com",
+              "avatarUrls": {
+                "48x48": "https://myCompany.com/secure/useravatar?ownerId=u9058&avatarId=11401",
+                "24x24": "https://myCompany.com/secure/useravatar?size=small&ownerId=u9058&avatarId=11401",
+                "16x16": "https://myCompany.com/secure/useravatar?size=xsmall&ownerId=u9058&avatarId=11401",
+                "32x32": "https://myCompany.com/secure/useravatar?size=medium&ownerId=u9058&avatarId=11401"
+              },
+              "displayName": "Paul Evans",
+              "active": true,
+              "timeZone": "America/Chicago"
+            },
+            "body": "[~S9054] [~K4609]This story needs to be refined at the earliest.",
+            "updateAuthor": {
+              "self": "https://myCompany.com/rest/api/2/user?username=U9058",
+              "name": "U9058",
+              "key": "u9058",
+              "emailAddress": "paul@company.com",
+              "avatarUrls": {
+                "48x48": "https://myCompany.com/secure/useravatar?ownerId=u9058&avatarId=11401",
+                "24x24": "https://myCompany.com/secure/useravatar?size=small&ownerId=u9058&avatarId=11401",
+                "16x16": "https://myCompany.com/secure/useravatar?size=xsmall&ownerId=u9058&avatarId=11401",
+                "32x32": "https://myCompany.com/secure/useravatar?size=medium&ownerId=u9058&avatarId=11401"
+              },
+              "displayName": "Paul Evans",
+              "active": true,
+              "timeZone": "America/Chicago"
+            },
+            "created": "2018-09-11T11:48:46.192-0500",
+            "updated": "2018-09-11T11:48:46.192-0500"
+          }
+        ],
+        "maxResults": 3,
+        "total": 3,
+        "startAt": 0
+      },
+      "votes": {
+        "self": "https://myCompany.com/rest/api/2/issue/CB-4037/votes",
+        "votes": 0,
+        "hasVoted": false
+      },
+      "worklog": {
+        "startAt": 0,
+        "maxResults": 20,
+        "total": 0,
+        "worklogs": []
+      }
+    }
+  },
+  "comment": {
+    "self": "https://myCompany.com/rest/api/2/issue/27371/comment/20949",
+    "id": "20949",
+    "author": {
+      "self": "https://myCompany.com/rest/api/2/user?username=U9058",
+      "name": "U9058",
+      "key": "u9058",
+      "emailAddress": "paul@company.com",
+      "avatarUrls": {
+        "48x48": "https://myCompany.com/secure/useravatar?ownerId=u9058&avatarId=11401",
+        "24x24": "https://myCompany.com/secure/useravatar?size=small&ownerId=u9058&avatarId=11401",
+        "16x16": "https://myCompany.com/secure/useravatar?size=xsmall&ownerId=u9058&avatarId=11401",
+        "32x32": "https://myCompany.com/secure/useravatar?size=medium&ownerId=u9058&avatarId=11401"
+      },
+      "displayName": "Paul Evans",
+      "active": true,
+      "timeZone": "America/Chicago"
+    },
+    "body": "[~S9054] [~K4609]This story needs to be refined at the earliest.",
+    "updateAuthor": {
+      "self": "https://myCompany.com/rest/api/2/user?username=U9058",
+      "name": "U9058",
+      "key": "u9058",
+      "emailAddress": "paul@company.com",
+      "avatarUrls": {
+        "48x48": "https://myCompany.com/secure/useravatar?ownerId=u9058&avatarId=11401",
+        "24x24": "https://myCompany.com/secure/useravatar?size=small&ownerId=u9058&avatarId=11401",
+        "16x16": "https://myCompany.com/secure/useravatar?size=xsmall&ownerId=u9058&avatarId=11401",
+        "32x32": "https://myCompany.com/secure/useravatar?size=medium&ownerId=u9058&avatarId=11401"
+      },
+      "displayName": "Paul Evans",
+      "active": true,
+      "timeZone": "America/Chicago"
+    },
+    "created": "2018-09-11T11:48:46.192-0500",
+    "updated": "2018-09-11T11:48:46.192-0500"
+  }
+}

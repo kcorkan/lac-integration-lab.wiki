@@ -2,22 +2,22 @@
   {
     "name": "Rally Feature ",
     "object_type": "PortfolioItem/Feature",
-    "system_ident": 1,
-    "query": "(Project.Name = \"Online Store\")",
+    "system_ident": "{ENTER RALLY SYSTEM_IDENT HERE}",
+    "query": "(ObjectID > 0)",
     "ordinal": 1,
-    "last_run": "2019-06-04T17:03:52.318+00:00",
+    "last_run": "2019-06-05T17:03:52.318Z",
     "fields": [
       {
         "ac_sync_cfg_ident": 1,
-        "ac_field_def_ident": 2
+        "ac_field_def_ident": "{ENTER RALLY FIELD_DEF IDENT FOR SYNC CONFIG HERE}"
       },
       {
         "ac_sync_cfg_ident": 1,
-        "ac_field_def_ident": 1
+        "ac_field_def_ident": "{ENTER RALLY FIELD_DEF IDENT FOR SYNC CONFIG HERE}"
       },
       {
         "ac_sync_cfg_ident": 1,
-        "ac_field_def_ident": 101
+        "ac_field_def_ident": "{ENTER RALLY FIELD_DEF IDENT FOR SYNC CONFIG HERE}"
       }
     ]
   }
