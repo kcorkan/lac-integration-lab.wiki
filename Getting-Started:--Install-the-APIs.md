@@ -31,3 +31,5 @@
 ![Alt Text](images/apis.png)
 
 NOTE: Teamspaces is being used here to keep the integration APIs separate from other lab APIs during classroom instruction.  This may not be necessary for other scenarios.  
+
+Next: [**Initialize the API Definitions**](Getting-Started:-Initialize-the-API-Definition.md)
