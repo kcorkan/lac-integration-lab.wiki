@@ -24,7 +24,7 @@ A source system_ident and target system_ident is needed from Lab 2.
 |------------|------------|-------------|---------|---------|
 |Name        |Summary     |             |1        |1        |
 |            |Project     |KC1          |1        |1        |
-|Name        |Epic Name   |1            |1        |         |
+|Name        |Epic Name   |             |1        |1        |
 
 * Save the record
 * This may take some time as there is a rule on the cfg_obj_field table to go to each API and call a function called validateField to verify that the field exists in the system and add that field to the field_def table for the system and type.  
