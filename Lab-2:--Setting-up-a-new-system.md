@@ -5,7 +5,7 @@ Lab 1: Getting Started has been completed.
 1.  Determine the Source System - for this exercise we'll go from Rally to Jira so the source system will be Rally
 2.  Collect the following information:
     - Rally Webservice API Url (https://rally1.rallydev.com/slm/webservice/v2.0/)
-    - Rally Username/Password
+    - Rally Username/Password (provided in class)
     - Workspace GUID (a6c63162-cbc5-4c01-9734-bd7388be9746)
 3.  Navigate to the Agile Central API and go to the Data Explorer
 4.  Select the `ac_system` entity
@@ -15,8 +15,8 @@ Lab 1: Getting Started has been completed.
 
 # Setup the target system (Jira)
 1.  Collect the following information:
-    - Jira Url (https://rsjira.atlassian.net)
-    - Jira Username and password
+    - Jira Url (https://gritlogicllc.atlassian.net)
+    - Jira Username and password (provided in class)
     - Jira webhookid - this is used to identify the system for the webhook
     - Jira Epic Link field - in the default cases this is "Epic Link"
     - Jira Epic Link Name - in the default cases this is "Epic Story Link"
