@@ -4,6 +4,9 @@
 ## Install the API
 1.  Stop the Live API Creator server
 2.  Clone the repository into a local repository outside of the Live API Creator Server folder structure
+```
+  git clone https://github.com/kcorkan/lac-integration-lab.git
+```
 3.  Change directory to the cloned git repository
 4.  Copy the Integration Derby database into the Live API Creator Server folder:
     ```
@@ -31,5 +34,3 @@
 ![Alt Text](images/apis.png)
 
 NOTE: Teamspaces is being used here to keep the integration APIs separate from other lab APIs during classroom instruction.  This may not be necessary for other scenarios.  
-
-Next: [Initialize the API Definition](Getting-Started:-Initialize-the-API-Definition.md)
