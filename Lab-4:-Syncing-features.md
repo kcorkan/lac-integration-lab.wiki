@@ -10,8 +10,11 @@ Labs 1 must be completed before this.
 
 # Create a feature
 * Login to Rally
-* Goto Portfolio items
-* Click on Add Feature
-* Enter a feature name
+* In the menu, navigate to Portfolio > Portfolio Item
+* Click on Add New button 
+* In the New Feature box, enter a name that is memorable for you 
+* Click Add 
+* Observe the catalyst in the Orchestrator and the Reaction with a status of 0
+* Goto the runReactionBatch resource in the Orchestrator and click the TEST button 
 * Login to Jira
-* Click on Issues to see the new feature
+* Refresh the Issues to see the new feature
