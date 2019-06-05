@@ -8,9 +8,9 @@
   git clone https://github.com/kcorkan/lac-integration-lab.git
 ```
 3.  Change directory to the cloned git repository
-4.  Copy the Integration Derby database into the Live API Creator Server folder:
+4.  Copy the Integration Derby database into the Live API Creator Server folder either using windows explorer or command line:
     ```
-    cp -f ./UserFiles/Integration <Live API Creator Folder>/CALiveAPICreator/
+    cp -f ./UserFiles/IntegrationDB <Live API Creator Folder>/CALiveAPICreator/
     ```
 5.  Copy the ./integration folder into the Live API Creator Server teamspaces folder:
    ```
