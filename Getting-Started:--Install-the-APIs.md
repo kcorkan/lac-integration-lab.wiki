@@ -10,11 +10,11 @@
 3.  Change directory to the cloned git repository
 4.  Copy the Integration Derby database into the Live API Creator Server folder either using windows explorer or command line:
     ```
-    cp -f ./UserFiles/IntegrationDB <Live API Creator Folder>/CALiveAPICreator/
+    cp -f ./UserFiles/IntegrationDB <Live API Creator Folder>/CALiveAPICreator/IntegrationDB
     ```
 5.  Copy the ./integration folder into the Live API Creator Server teamspaces folder:
    ```
-   cp -f ./integration <Live API Creator Folder>/CALiveAPICreator/jetty.repository/teamspaces
+   cp -f ./integration <Live API Creator Folder>/CALiveAPICreator/jetty.repository/teamspaces/integration
    ```
 6. Copy the integration-utils.jar from the UserFiles folder into the Live API Creator Server libraries:
    ```
