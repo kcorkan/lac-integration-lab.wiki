@@ -1,0 +1,24 @@
+[
+  {
+    "name": "Rally Feature ",
+    "object_type": "PortfolioItem/Feature",
+    "system_ident": 1,
+    "query": "(Project.Name = \"Online Store\")",
+    "ordinal": 1,
+    "last_run": "2019-06-04T17:03:52.318+00:00",
+    "fields": [
+      {
+        "ac_sync_cfg_ident": 1,
+        "ac_field_def_ident": 2
+      },
+      {
+        "ac_sync_cfg_ident": 1,
+        "ac_field_def_ident": 1
+      },
+      {
+        "ac_sync_cfg_ident": 1,
+        "ac_field_def_ident": 101
+      }
+    ]
+  }
+]
