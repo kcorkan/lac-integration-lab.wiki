@@ -32,21 +32,6 @@ To create a webhook for use with the integration:
 ### Field Def Attributes
 Fields that are not straight text or number fields may need additional configuration in the `ac_field_def` table.  A default configuration is built into a rule on the `ac_field_def` table.  Depending on the requirements or integration mappings defined for the field, the attributes may need to be tweaked.    
 
-Attributes automatically set on the `ac_field_def` are: 
-* `name`
-* `id`
-* `attribute_type`
-
-These are pulled from the field definition in Jira (can be found at `<jira server>/rest/api/2/field`)
-
-For more complex attribute types, the following fields are automatically set on the jira_field_def table to indicate how to get to the user friendly value of a field and the system value of a field.  
-
-In Jira, some fields (Project, for example) cannot be updated using their user values and require a key or an id to be updated.  
-
-Other fields (fields with a schema_type = option) need a specific object format in order to update the rest interface.  
-
-In these cases, the integration makes use of the following fields on the jira_field_def table: 
-
 * `user_attribute` - The value that is used when mapping to another system - typically the user friendly value 
 * `system_attribute` - The value that is used when updating (or querying) the jira system.  
 
