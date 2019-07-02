@@ -12,8 +12,8 @@ _**Manual Steps (to be automated)**_
 
 ### Step 1: System Setup
 A system is defined as a scope for an integration.  System parameters are setup within the relevant API and differ by API type. <br>
-[Setting up a JIRA System](https://gitlab.com/kcorkan/lac-integrations/wikis/Jira-System-Definition)<br> 
-[Setting up an Agile Central System](https://gitlab.com/kcorkan/lac-integrations/wikis/Agile-Central-System-Definition)<br> 
+[Setting up a JIRA System](https://github.com/kcorkan/lac-integration-lab/wikis/Jira-System-Definition)<br> 
+[Setting up an Agile Central System](https://github.com/kcorkan/lac-integration-lab/wikis/Agile-Central-System-Definition)<br> 
 
 ### Step 2: Workflow Setup
 For each object type and direction in an integration workflow, setup the configuration in the `cfg_obj` table.  Each configuration has:
@@ -58,10 +58,10 @@ Once the sync configuration is setup, associate the appropriate field definition
 
 ### Step 7: Create Webhooks
 If the system API supports webhooks, create them for the data that you would like to have synced for that system.  Instructions for creating webhooks are system specific.  Please refer to instructions in the relevant system documentation.  
-[Setting up a JIRA Webhooks](https://github.com/RallyTechServices/lac-integrations/wiki/Jira-System-Definition#creating-webhooks)<br> 
-[Setting up an Agile Central Webhooks](https://github.com/RallyTechServices/lac-integrations/wiki/Agile-Central-System-Definition#creating-webhooks)<br> 
+[Setting up a JIRA Webhooks](https://github.com/kcorkan/lac-integration-lab/wiki/Jira-System-Definition#creating-webhooks)<br> 
+[Setting up an Agile Central Webhooks](https://github.com/kcorkan/lac-integration-lab/wiki/Agile-Central-System-Definition#creating-webhooks)<br> 
 
 ### Step 8: Verify Field Def Attributes
 Additional settings on field def attributes are system specific.  The integration should provide default values for these, but if the mappings desired are different, then the attributes may need to be adjusted.  Please refer to the system specific setup documentation for more details.  
-[Jira Field Def Attributes](https://gitlab.com/kcorkan/lac-integrations/wikis/Jira-System-Definition#field-def-attributes)<br> 
-[Agile Central Field Def Attributes](https://gitlab.com/kcorkan/lac-integrations/wikis/Agile-Central-System-Definition#field-def-attributes)<br> 
+[Jira Field Def Attributes](https://github.com/kcorkan/lac-integration-lab/wikis/Jira-System-Definition#field-def-attributes)<br> 
+[Agile Central Field Def Attributes](https://github.com/kcorkan/lac-integration-lab/wikis/Agile-Central-System-Definition#field-def-attributes)<br> 
