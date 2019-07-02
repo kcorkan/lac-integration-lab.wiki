@@ -9,4 +9,4 @@
 
 ## [Terminology](https://github.com/kcorkan/lac-integration-lab/wiki/Terminology)
 
-## LAC Integration Code Base Wiki 
+## LAC Integration Code Base Wiki
