@@ -10,3 +10,4 @@
 ## [Terminology](https://github.com/kcorkan/lac-integration-lab/wiki/Terminology)
 
 ## LAC Integration Code Base Wiki
+[Setting up a new integration](https://github.com/kcorkan/lac-integration-lab/wiki/Setting-up-a-new-Integration)
