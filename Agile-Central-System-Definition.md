@@ -35,7 +35,7 @@ Fields that are not straight text or number fields may need additional configura
 Attributes automatically set on the `ac_field_def` are: 
 * `name`
 * `id`
-* `schema_type`
+* `attribute_type`
 
 These are pulled from the field definition in Jira (can be found at `<jira server>/rest/api/2/field`)
 
