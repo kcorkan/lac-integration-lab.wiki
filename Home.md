@@ -15,7 +15,7 @@
 * [Jira System Definition](https://github.com/kcorkan/lac-integration-lab/wiki/Jira-System-Definition)
 * [Transformations](https://github.com/kcorkan/lac-integration-lab/wiki/Transformations)
 * [Installing a new war onto Apache Tomcat](https://github.com/kcorkan/lac-integration-lab/wiki/Installing-a-new-war-onto-an-Apache-Tomcat)
-* [Iteration Syncing with project key](https://github.com/kcorkan/lac-integration-lab/wiki/Iteration-Syncing-(with-Project-Key)
+* [Iteration Syncing with project key](https://github.com/kcorkan/lac-integration-lab/wiki/Iteration-Syncing-(with-Project-Key))
 * [Jira: Enabling Blocked Status name mapping](https://github.com/kcorkan/lac-integration-lab/wiki/Jira---Enabling-Blocked-Status-name-mapping)
 * [Jira: Mapping statusCategory instead of status]()
 * [Jira: REST API notes](https://github.com/kcorkan/lac-integration-lab/wiki/Jira---REST-API-notes)
