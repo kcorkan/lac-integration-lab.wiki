@@ -1,3 +1,3 @@
-See wiki for LAC Integration Lab here:  
+[LAC Integration Lab Instructions](https://github.com/kcorkan/lac-integration-lab/wiki/LAC-Integration-Lab)
 
-See wiki for LAC Integration code base here: 
+Wiki for LAC Integration code base
